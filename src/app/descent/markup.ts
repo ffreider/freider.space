@@ -144,7 +144,7 @@ p { margin: 0; }
 .hero { min-height: 100svh; display: flex; flex-direction: column; justify-content: center; padding-block: 110px 80px; }
 .name { font-family: var(--f-display); font-weight: 800; font-size: clamp(68px, 11vw, 176px); line-height: .86; letter-spacing: -0.045em; margin: 0 0 28px; }
 .who { display: flex; gap: 18px; align-items: center; margin-bottom: 18px; }
-.who img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; }
+.who img { width: 120px; height: 120px; flex-shrink: 0; border-radius: 50%; object-fit: cover; }
 .tagline { font-size: clamp(20px, 2vw, 25px); line-height: 1.35; font-weight: 500; max-width: 26ch; }
 .links { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 24px; font: 500 16px/1 var(--f-body); }
 .hint { margin-top: 48px; font: 400 15px/1.5 var(--f-body); color: var(--ink-3); max-width: 40ch; }
@@ -411,7 +411,7 @@ export const DESCENT_BODY = String.raw`
     <div class="col">
       <h1 class="name">Freider<br>Fløan</h1>
       <div class="who">
-        <img src="/descent/portrait.jpg" alt="Freider Fløan" width="420" height="420">
+        <img src="/descent/portrait.jpg" alt="Freider Fløan" width="480" height="480">
         <p class="tagline" data-t="tagline"></p>
       </div>
       <div class="links">
