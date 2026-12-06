@@ -29,7 +29,7 @@ export const CARDS = {
   personal: {
     path: "/contact",
     file: "freider-floan.vcf",
-    email: "freider.floan@gmail.com",
+    email: "freider@freider.space",
     title: "Your friendly neighbourhood spaceman",
     intro: "I like starting things, mostly about space.",
   },
